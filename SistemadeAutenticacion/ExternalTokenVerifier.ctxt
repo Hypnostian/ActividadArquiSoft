@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=ExternalTokenVerifier
+comment1.params=token
+comment1.target=boolean\ verify(java.lang.String)
+comment2.params=token
+comment2.target=java.lang.String\ extractEmail(java.lang.String)
+comment3.params=token
+comment3.target=java.lang.String\ extractName(java.lang.String)
+numComments=4

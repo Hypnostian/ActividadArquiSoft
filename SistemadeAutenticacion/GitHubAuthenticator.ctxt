@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=GitHubAuthenticator
+comment1.params=credentials
+comment1.target=AuthResult\ authenticate(Credentials)
+comment2.params=provider
+comment2.target=boolean\ supports(AuthProvider)
+comment3.params=
+comment3.target=java.lang.String\ name()
+numComments=4

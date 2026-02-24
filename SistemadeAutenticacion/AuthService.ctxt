@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=AuthService
+comment1.params=provider\ credentials
+comment1.target=AuthResult\ login(AuthProvider,\ Credentials)
+comment2.params=sessionId
+comment2.target=void\ logout(java.lang.String)
+comment3.params=refreshToken
+comment3.target=AuthResult\ refreshToken(java.lang.String)
+numComments=4

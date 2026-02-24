@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=TokenSigner
+comment1.params=payload
+comment1.target=java.lang.String\ sign(java.lang.String)
+comment2.params=token
+comment2.target=boolean\ verify(java.lang.String)
+comment3.params=
+comment3.target=java.lang.String\ algorithm()
+numComments=4

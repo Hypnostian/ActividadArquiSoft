@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=AuthenticatorFactory
+comment1.params=provider
+comment1.target=Authenticator\ getAuthenticator(AuthProvider)
+comment2.params=provider\ authenticator
+comment2.target=void\ register(AuthProvider,\ Authenticator)
+comment3.params=
+comment3.target=java.util.List\ supportedProviders()
+numComments=4
