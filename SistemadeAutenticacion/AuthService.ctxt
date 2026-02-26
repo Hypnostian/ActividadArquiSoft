@@ -1,9 +1,11 @@
 #BlueJ class context
 comment0.target=AuthService
-comment1.params=provider\ credentials
-comment1.target=AuthResult\ login(AuthProvider,\ Credentials)
-comment2.params=sessionId
-comment2.target=void\ logout(java.lang.String)
-comment3.params=refreshToken
-comment3.target=AuthResult\ refreshToken(java.lang.String)
-numComments=4
+comment1.params=authenticatorFactory\ userRepository\ tokenService
+comment1.target=AuthService(AuthenticatorFactory,\ UserRepository,\ TokenService)
+comment2.params=provider\ credentials
+comment2.target=AuthResult\ login(AuthProvider,\ Credentials)
+comment3.params=sessionId
+comment3.target=void\ logout(java.lang.String)
+comment4.params=refreshToken
+comment4.target=AuthResult\ refreshToken(java.lang.String)
+numComments=5

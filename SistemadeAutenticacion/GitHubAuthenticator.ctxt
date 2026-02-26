@@ -1,9 +1,17 @@
 #BlueJ class context
 comment0.target=GitHubAuthenticator
-comment1.params=credentials
-comment1.target=AuthResult\ authenticate(Credentials)
-comment2.params=provider
-comment2.target=boolean\ supports(AuthProvider)
-comment3.params=
-comment3.target=java.lang.String\ name()
-numComments=4
+comment1.params=clientId\ clientSecret\ tokenVerifier
+comment1.target=GitHubAuthenticator(java.lang.String,\ java.lang.String,\ ExternalTokenVerifier)
+comment2.params=credentials
+comment2.target=AuthResult\ authenticate(Credentials)
+comment3.params=provider
+comment3.target=boolean\ supports(AuthProvider)
+comment4.params=
+comment4.target=java.lang.String\ name()
+comment5.params=
+comment5.target=java.lang.String\ getClientId()
+comment6.params=
+comment6.target=java.lang.String\ getClientSecret()
+comment7.params=
+comment7.target=ExternalTokenVerifier\ getTokenVerifier()
+numComments=8

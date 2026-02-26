@@ -1,9 +1,17 @@
 #BlueJ class context
 comment0.target=AuthenticatorFactory
-comment1.params=provider
-comment1.target=Authenticator\ getAuthenticator(AuthProvider)
-comment2.params=provider\ authenticator
-comment2.target=void\ register(AuthProvider,\ Authenticator)
-comment3.params=
-comment3.target=java.util.List\ supportedProviders()
-numComments=4
+comment1.params=
+comment1.target=AuthenticatorFactory()
+comment2.params=provider
+comment2.target=Authenticator\ getAuthenticator(AuthProvider)
+comment3.params=provider\ authenticator
+comment3.target=void\ register(AuthProvider,\ Authenticator)
+comment4.params=
+comment4.target=java.util.List\ supportedProviders()
+comment5.params=
+comment5.target=Authenticator\ getGoogle()
+comment6.params=
+comment6.target=Authenticator\ getGithub()
+comment7.params=
+comment7.target=Authenticator\ getEmail()
+numComments=8

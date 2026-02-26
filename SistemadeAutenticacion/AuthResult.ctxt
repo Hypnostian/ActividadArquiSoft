@@ -1,9 +1,15 @@
 #BlueJ class context
 comment0.target=AuthResult
-comment1.params=
-comment1.target=boolean\ isSuccess()
-comment2.params=
-comment2.target=java.lang.String\ getMessage()
-comment3.params=
-comment3.target=Session\ getSession()
-numComments=4
+comment1.params=success\ message\ session
+comment1.target=AuthResult(boolean,\ java.lang.String,\ Session)
+comment2.params=message\ session
+comment2.target=AuthResult\ ok(java.lang.String,\ Session)
+comment3.params=message
+comment3.target=AuthResult\ fail(java.lang.String)
+comment4.params=
+comment4.target=boolean\ isSuccess()
+comment5.params=
+comment5.target=java.lang.String\ getMessage()
+comment6.params=
+comment6.target=Session\ getSession()
+numComments=7

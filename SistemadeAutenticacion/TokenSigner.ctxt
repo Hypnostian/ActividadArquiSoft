@@ -1,9 +1,15 @@
 #BlueJ class context
 comment0.target=TokenSigner
-comment1.params=payload
-comment1.target=java.lang.String\ sign(java.lang.String)
-comment2.params=token
-comment2.target=boolean\ verify(java.lang.String)
-comment3.params=
-comment3.target=java.lang.String\ algorithm()
-numComments=4
+comment1.params=algorithm\ secretKey\ publicKey
+comment1.target=TokenSigner(java.lang.String,\ java.lang.String,\ java.lang.String)
+comment2.params=payload
+comment2.target=java.lang.String\ sign(java.lang.String)
+comment3.params=token
+comment3.target=boolean\ verify(java.lang.String)
+comment4.params=
+comment4.target=java.lang.String\ algorithm()
+comment5.params=
+comment5.target=java.lang.String\ getSecretKey()
+comment6.params=
+comment6.target=java.lang.String\ getPublicKey()
+numComments=7

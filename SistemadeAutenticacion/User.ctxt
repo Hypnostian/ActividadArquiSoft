@@ -1,9 +1,13 @@
 #BlueJ class context
 comment0.target=User
-comment1.params=
-comment1.target=java.lang.String\ getId()
+comment1.params=id\ email\ fullName\ passwordHash
+comment1.target=User(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
 comment2.params=
-comment2.target=java.lang.String\ getEmail()
+comment2.target=java.lang.String\ getId()
 comment3.params=
-comment3.target=java.lang.String\ getFullName()
-numComments=4
+comment3.target=java.lang.String\ getEmail()
+comment4.params=
+comment4.target=java.lang.String\ getFullName()
+comment5.params=
+comment5.target=java.lang.String\ getPasswordHash()
+numComments=6

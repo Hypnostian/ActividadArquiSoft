@@ -1,9 +1,18 @@
 #BlueJ class context
 comment0.target=ExternalTokenVerifier
-comment1.params=token
-comment1.target=boolean\ verify(java.lang.String)
+comment1.params=endpointUrl\ timeoutMs\ audience
+comment1.target=ExternalTokenVerifier(java.lang.String,\ int,\ java.lang.String)
 comment2.params=token
-comment2.target=java.lang.String\ extractEmail(java.lang.String)
+comment2.target=boolean\ verify(java.lang.String)
+comment2.text=\r\n\ Token\ de\ ejemplo\ para\ pruebas\:\r\n\ "valid\:correo@dominio.com\:Nombre\ Apellido"\r\n
 comment3.params=token
-comment3.target=java.lang.String\ extractName(java.lang.String)
-numComments=4
+comment3.target=java.lang.String\ extractEmail(java.lang.String)
+comment4.params=token
+comment4.target=java.lang.String\ extractName(java.lang.String)
+comment5.params=
+comment5.target=java.lang.String\ getEndpointUrl()
+comment6.params=
+comment6.target=int\ getTimeoutMs()
+comment7.params=
+comment7.target=java.lang.String\ getAudience()
+numComments=8

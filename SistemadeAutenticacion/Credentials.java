@@ -1,8 +1,14 @@
 public class Credentials {
 
-    private AuthProvider provider;
-    private String identifier;
-    private String secret;
+    private final AuthProvider provider;
+    private final String identifier; // email o userId externo
+    private final String secret;     // password o token
+
+    public Credentials(AuthProvider provider, String identifier, String secret) {
+        this.provider = provider;
+        this.identifier = identifier;
+        this.secret = secret;
+    }
 
     public AuthProvider getProvider() {
         return provider;
